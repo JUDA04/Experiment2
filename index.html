@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Band - PRINCE JERICHO BAND</title>
+  <style>
+    body {
+      background-color: #0e0e0e;
+      font-family: Arial, sans-serif;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #00ffc8;
+      font-size: 2.5em;
+      margin-bottom: 40px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+
+    .media, .form {
+      background-color: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 255, 200, 0.15);
+      flex: 1 1 400px;
+    }
+
+    h2 {
+      color: #00ffc8;
+      margin-bottom: 15px;
+    }
+
+    audio {
+      width: 100%;
+      margin: 15px 0;
+      border-radius: 8px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 250px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 5px;
+      background-color: #2d2d2d;
+      color: white;
+    }
+
+    input[type="submit"], input[type="reset"] {
+      background-color: #00ffc8;
+      color: #000;
+      font-weight: bold;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #00cfa3;
+    }
+
+    fieldset {
+      margin-top: 20px;
+      border: 1px solid #00ffc8;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    legend {
+      padding: 0 10px;
+      color: #00ffc8;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎶 Music Band - Media & Fan Form</h1>
+
+  <div class="container">
+
+    <!-- Media Section -->
+    <div class="media">
+      <h2>🎧 Listen to Our Guitar Track</h2>
+      <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+      <h2>🎬 Watch Our Band Live</h2>
+      <iframe width="100%" height="250"
+        src="https://www.youtube.com/embed/OiFsi0lr6Vk"
+        title="I Want It That Way | Backstreet Boys Live Band Performance"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- Form Section -->
+    <div class="form">
+      <h2>📋 Fan Registration Form</h2>
+      <form action="/action_page.php" method="get">
+
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="fname">
+
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lname">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+
+        <label for="genre">Favorite Genre</label>
+        <select id="genre" name="genre">
+          <option value="rock">Rock</option>
+          <option value="jazz">Jazz</option>
+          <option value="pop">Pop</option>
+          <option value="hiphop">Hip Hop</option>
+        </select>
+
+        <label for="msg">Message to Band</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <fieldset>
+          <legend>Subscribe to:</legend>
+          <label><input type="checkbox" name="news" value="newsletter"> Newsletter</label><br>
+          <label><input type="checkbox" name="news" value="events"> Event Alerts</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>You are a:</legend>
+          <label><input type="radio" name="role" value="fan"> Fan</label>
+          <label><input type="radio" name="role" value="artist"> Artist</label>
+        </fieldset>
+
+        <label for="range">Volume Preference</label>
+        <input type="range" id="range" name="volume" min="0" max="100">
+
+        <label for="tel">Phone</label>
+        <input type="tel" id="tel" name="tel">
+
+        <label for="url">Your Website</label>
+        <input type="url" id="url" name="website">
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
